@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: CodeGo's iOS Tweaks & Apps Repository
-Date: ven., 30 oct. 2026 08:30:03 UTC
+Date: lun., 02 nov. 2026 13:12:56 UTC
 MD5Sum:
- 3a90bc16d97a3382619e0c0dbc827edd 16581 Packages
- 6f992d2fdfbd2723f6f6cec1808839c7 4329 Packages.gz
- 6fc35494e35bd9ea511758ffa7168ae8 4267 Packages.bz2
+ 6208d78a0bd9a45ed9c53de9f94f87ca 17359 Packages
+ b533f3232d152a6754893b6e795db61f 4480 Packages.gz
+ 1293e52170d35faa2d80faf249da100b 4387 Packages.bz2
 SHA256:
- f4213ee18f61f9fce4f81f043c0f902d43bb1e46c08e043193c165b7ec21a885 16581 Packages
- 02e92c2eca78845a9632ed53b8f80cd46bc066e391f25b87008db6a25d45a611 4329 Packages.gz
- 0ce17f82b85667ef0c457c09938a0897eebf3d1ca00a8382851e26ee5a4d62f1 4267 Packages.bz2
+ 708256a82ac1d28372f642e2beb2193305dfc9d8cf9f49368377b2894915402d 17359 Packages
+ fd5e7b7e2f3b77541f5ff39eeb8a53e226cb12391e1c74f859d915408ded5cdc 4480 Packages.gz
+ 6f06866e559adc97156a17a244d676afcff0a2c3c5fc6a215388576f4d53265e 4387 Packages.bz2

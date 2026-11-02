@@ -18,7 +18,7 @@
           <key>class</key><string>DepictionMarkdownTextView</string>
           <key>markdown</key><string>Affiche les lieux CloudNote sur la carte de **LocSim**.
 
-Le pin du volet simule la ville affichée et montre la date de la note. Le bouton + crée le conteneur du lieu et demande à Ghost une formule neuve. Paramètre peut couper cette formule. Chaque app peut exiger un pays : Start n'ouvre le conteneur que si l'IP de sortie correspond. La liste importe, renomme et place un lieu.
+Le pin du volet simule la ville affichée et montre la date de la note. Le bouton + crée le conteneur du lieu et demande à Ghost une formule neuve. Paramètre peut couper cette formule. Chaque app peut exiger un pays : Start n'ouvre le conteneur que si l'IP de sortie correspond. La liste importe, renomme et place un lieu. Paramètre garde une liste de proxys HTTP pour l'app choisie.
 
 Nécessite LocSim by Mika et Crane.</string>
         </dict>
@@ -33,7 +33,7 @@ Nécessite LocSim by Mika et Crane.</string>
         <dict>
           <key>class</key><string>DepictionTableTextView</string>
           <key>title</key><string>Version</string>
-          <key>text</key><string>0.0.43</string>
+          <key>text</key><string>0.0.47</string>
         </dict>
         <dict>
           <key>class</key><string>DepictionTableTextView</string>
@@ -51,6 +51,17 @@ Nécessite LocSim by Mika et Crane.</string>
       <key>tabname</key><string>Changelog</string>
       <key>views</key>
       <array>
+        <dict>
+          <key>class</key><string>DepictionSubheaderView</string>
+          <key>title</key><string>v0.0.47</string>
+        </dict>
+        <dict>
+          <key>class</key><string>DepictionMarkdownTextView</string>
+          <key>markdown</key><string>- Liste de proxys : une ligne, le i ouvre la fiche, Ajouter en bas, glisser pour supprimer
+- Le proxy coché reste quand on change d'app et sert à l'app choisie
+- Lien de rotation, appelé sans passer par le proxy
+- Un conteneur rendu par défaut dans Crane reste dans la liste</string>
+        </dict>
         <dict>
           <key>class</key><string>DepictionSubheaderView</string>
           <key>title</key><string>v0.0.43</string>

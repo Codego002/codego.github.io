@@ -19,14 +19,14 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Le pin du volet simule la ville affichée et montre la date de la note. Le bouton + crée le conteneur du lieu et demande à Ghost une formule neuve. Paramètre peut couper cette formule. Chaque app peut exiger un pays : Start n'ouvre le conteneur que si l'IP de sortie correspond. La liste importe, renomme et place un lieu.",
+          "markdown": "Le pin du volet simule la ville affichée et montre la date de la note. Le bouton + crée le conteneur du lieu et demande à Ghost une formule neuve. Paramètre peut couper cette formule. Chaque app peut exiger un pays : Start n'ouvre le conteneur que si l'IP de sortie correspond. La liste importe, renomme et place un lieu. Paramètre garde une liste de proxys HTTP pour l'app choisie.",
           "useSpacing": true
         },
         {
           "class": "DepictionSeparatorView"
         },
         {"class": "DepictionTableTextView","title": "Package ID","text": "com.codego.maplocghost"},
-        {"class": "DepictionTableTextView","title": "Version","text": "0.0.43"},
+        {"class": "DepictionTableTextView","title": "Version","text": "0.0.47"},
         {"class": "DepictionTableTextView","title": "Requires","text": "LocSim by Mika, Crane, iOS 15+"},
         {"class": "DepictionTableTextView","title": "Maintainer","text": "CodeGo"},
         {"class": "DepictionSpacerView","spacing": 16}
@@ -36,6 +36,12 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {"class": "DepictionSubheaderView","title": "v0.0.47","useBoldText": true},
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Liste de proxys : une ligne, le i ouvre la fiche, Ajouter en bas, glisser pour supprimer\n- Le proxy coché reste quand on change d'app et sert à l'app choisie\n- Lien de rotation, appelé sans passer par le proxy\n- Un conteneur rendu par défaut dans Crane reste dans la liste",
+          "useSpacing": true
+        },
         {"class": "DepictionSubheaderView","title": "v0.0.43","useBoldText": true},
         {
           "class": "DepictionMarkdownView",
