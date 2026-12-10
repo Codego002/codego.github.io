@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: CodeGo's iOS Tweaks & Apps Repository
-Date: lun., 02 nov. 2026 13:12:56 UTC
+Date: jeu., 10 déc. 2026 11:44:20 UTC
 MD5Sum:
- 6208d78a0bd9a45ed9c53de9f94f87ca 17359 Packages
- b533f3232d152a6754893b6e795db61f 4480 Packages.gz
- 1293e52170d35faa2d80faf249da100b 4387 Packages.bz2
+ 3ece4f8723b707046a1bdcb5e04f01a4 18230 Packages
+ 3dc1aa653b1831ca4442e0af2d8ddca6 4706 Packages.gz
+ d44a5bc6129e4f1b138d9603c761fed2 4565 Packages.bz2
 SHA256:
- 708256a82ac1d28372f642e2beb2193305dfc9d8cf9f49368377b2894915402d 17359 Packages
- fd5e7b7e2f3b77541f5ff39eeb8a53e226cb12391e1c74f859d915408ded5cdc 4480 Packages.gz
- 6f06866e559adc97156a17a244d676afcff0a2c3c5fc6a215388576f4d53265e 4387 Packages.bz2
+ e9a0209cd31b9f0681c13dba98bc69761db11d287f3810dc9c10347a7b5a3d64 18230 Packages
+ 40fe6388ac2c9f36014c7626f619f4bd4d90972887a75eec4fea75ae4f6849bd 4706 Packages.gz
+ 7fdfa3d550a1aa915bc5209ae33da3f8de1ddb4a8a416d1fad31d9b1ee4b1b2b 4565 Packages.bz2

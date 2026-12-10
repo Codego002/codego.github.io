@@ -416,3 +416,22 @@ Name: FruitzAuto
 Icon: https://codego002.github.io/debs/fruitzauto-icon.png
 Depiction: https://codego002.github.io/depictions/com.fruitzauto.tweak/info.xml
 SileoDepiction: https://codego002.github.io/sileodepictions/com.fruitzauto.tweak/depiction.json
+
+Package: com.fruitzauto.tweak
+Version: 0.0.9-1+debug
+Architecture: iphoneos-arm64
+Maintainer: CodeGo
+Author: CodeGo
+Installed-Size: 364
+Depends: mobilesubstrate
+Filename: debs/com.fruitzauto.tweak_0.0.9-1+debug_iphoneos-arm64.deb
+Size: 102666
+MD5sum: a9b128490abf346f3794fad1a9320ba9
+SHA1: c300fbbc7cbf5c4153d0e89b2b1896417e0f4d81
+SHA256: 6a0d71086966a7702e5c81697b52d07049372c841c32f3a3a6a802df0638deb9
+Section: Tweaks
+Description: Bouton flottant Fruitz + PhotoTracker (badge used dans la galerie après upload confirmé, onglet Photos, serveur local :8777). L'icône et l'adresse de la feuille sont dans le paquet.
+Name: FruitzAuto
+Icon: https://codego002.github.io/debs/fruitzauto-icon.png
+Depiction: https://codego002.github.io/depictions/com.fruitzauto.tweak/info.xml
+SileoDepiction: https://codego002.github.io/sileodepictions/com.fruitzauto.tweak/depiction.json

@@ -10,12 +10,12 @@
         {"class": "DepictionSubheaderView", "title": "FruitzAuto", "useBoldText": true},
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Bouton flottant dans Fruitz. La date se remplit. Quand tu confirmes, l'intercepteur envoie le prénom, le genre et le fruit. Les détails et les GIFs partent depuis le panneau.",
+          "markdown": "Bouton flottant dans Fruitz + PhotoTracker. La date se remplit, l'intercepteur envoie le prénom/genre/fruit, les détails et GIFs partent depuis le panneau, et la galerie affiche 'used' sur les photos déjà uploadées.",
           "useSpacing": true
         },
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionTableTextView", "title": "Package ID", "text": "com.fruitzauto.tweak"},
-        {"class": "DepictionTableTextView", "title": "Version", "text": "0.0.7"},
+        {"class": "DepictionTableTextView", "title": "Version", "text": "0.0.9"},
         {"class": "DepictionTableTextView", "title": "Requires", "text": "iOS 15+"},
         {"class": "DepictionTableTextView", "title": "Maintainer", "text": "CodeGo"},
         {"class": "DepictionSpacerView", "spacing": 16}
@@ -25,6 +25,18 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {"class": "DepictionSubheaderView", "title": "v0.0.9", "useBoldText": true},
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- PhotoTracker : badge 'used' dans la galerie après confirmation d'upload\n- Onglet Photos dans le panneau (historique, activer/masquer, retirer)\n- Stockage partagé PhotoKit + serveur HTTP local 127.0.0.1:8777",
+          "useSpacing": true
+        },
+        {"class": "DepictionSubheaderView", "title": "v0.0.8", "useBoldText": true},
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Correction du défilement au-dessus du clavier sur les champs de connexion",
+          "useSpacing": true
+        },
         {"class": "DepictionSubheaderView", "title": "v0.0.7", "useBoldText": true},
         {
           "class": "DepictionMarkdownView",
